@@ -1,0 +1,13 @@
+name: deploy-app
+
+on:
+  pull_requests:
+               branches:
+                       - main
+  push:
+      branches:
+              - main
+jobs:
+    print:
+         runs-on: ubuntu
+         run: echo "Hello World!"       
